@@ -34,8 +34,8 @@
         ]
     },
     {
-        "file": "percycru.dlc",
-        "title": "Personality Switcher (RUSSIAN)",
+        "file": "FURBSWRU.DLC",
+        "title": "Personality Switcher (RUSSIAN, UPDATED)",
         "buttons": [
             { "title": "No Action", "action": [75,0,4,4] }
         ]
@@ -75,8 +75,8 @@
         ]
     },
     {
-        "file": "PERSCYC2.DLC",
-        "title": "PersonalitySwitcher (ENGLISH) by FurbLord",
+        "file": "FURBSWAP.DLC",
+        "title": "PersonalitySwitcher (ENGLISH, UPDATED) by FurbLord",
         "buttons": [
             { "title": "Ohmaigodidk", "action": [75,0,0,0] }
         ]
