@@ -2,7 +2,7 @@
 <html>
 <head>
     <meta charset='utf-8' />
-    <title>Modified Furby Web Bluetooth</title>
+    <title>Kawjer's Modified Furby Web Bluetooth</title>
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <link rel='stylesheet' href='furble.css'>
 </head>
@@ -28,7 +28,7 @@
 <div class='header'>
         <button id='connbtn' onclick='doConnectDisconnect()'>Connect to Furby</button>
     <div><h1>Kawjer's FurBLE</h1>
-    <span id='state'>Not connected to Furby</span></div>
+    <span id='state'>Not connected to your Furby Connect!</span></div>
     
 </div>
 
@@ -46,6 +46,14 @@
 
     <section id='actions'>
         <h2>Action Sequences</h2>
+        <div class='dlc-help' style='font-size:0.9em; line-height:1.4; margin:8px 0 16px;'>
+            <p lang='en'>
+                If you've installed the Personality Switcher, if the DLC has activated, wait for the Furby to restart, once it does. Hold the tail pulled and feed the Furby Connect twice to swap personalities. (+1 each time until it goes back to 0, base.) If your DLC has not activated, please hard reset your Furby Connect by tilting them upside down, and quickly holding the tail pulled and holding the feed sensor, feeding the Furby. After five seconds the Furby Connect's eyes should go black, if they did. Put the Furby back down and check if the batteries are fresh. If they are good enough to go please restart your browser or computer and try to upload the DLC to the Furby again.
+            </p>
+            <p lang='ru'>
+                Если вы установили Personality Switcher и DLC активировался, дождитесь перезапуска Furby. Когда он перезапустится, удерживайте хвост оттянутым и дважды покормите Furby Connect, чтобы сменить личность. (+1 при каждой смене, пока не вернётся к 0, то есть к базовой личности.) Если DLC не активировался, выполните полный сброс Furby Connect: переверните его вверх ногами, быстро оттяните хвост и удерживайте его, одновременно удерживая датчик кормления, то есть покормите Furby. Примерно через пять секунд глаза Furby Connect должны стать чёрными. Если так и произошло, поставьте Furby обратно и проверьте, свежие ли батарейки. Если с ними всё в порядке, перезапустите браузер или компьютер и снова попробуйте загрузить DLC на Furby.
+            </p>
+        </div>
         <div class='row' id='dlc-actions'></div>
         <div class='row'>
             <button onclick='triggerAction(39,3,8,1)'>Legendary!</button>
@@ -86,11 +94,11 @@
                 <button onclick='sendGPCmd([0x20, 0x0e])'>Stop continuous</button>
         </div>
         <h2>State</h2>-->
-        <ul id='sensor-state'><li>Waiting for connection...</li></ul>
+        <ul id='sensor-state'><li>Waiting for a connection...</li></ul>
     </section>
 
     <section id='no-web-bluetooth'>
-        <h3>Sorry, this browser doesn't seem to support Web Bluetooth. Works best with Chrome for Android.</h3>
+        <h3>Sorry, this browser doesn't seem to support Web Bluetooth. Please, use Google on a laptop/pc with Bluetooth or an android!.</h3>
     </section>
 </div>
 
