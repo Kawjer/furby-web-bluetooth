@@ -1,7 +1,7 @@
 [
     {
         "file": "FURBSWRU.DLC",
-        "title": "Personality Switcher (RUSSIAN, UPDATED)",
+        "title": "Personality Switcher (RUSSIAN, UPDATED) by FurbLord",
         "buttons": [
             { "title": "No Action", "action": [75,0,4,4] }
         ]
